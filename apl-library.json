@@ -1,0 +1,20 @@
+{
+  "name": "ypy",
+  "package": "ypy",
+  "version": "1.0.0",
+  "title": "مكتبة ypy — مكتبة ypy للغة APL للغة APL",
+  "description": "مكتبة ypy للغة APL. كلمات عربية للغة APL تلف حزمة ypy.",
+  "entry": "ypy_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ypy"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ypy"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ypy"
+}
