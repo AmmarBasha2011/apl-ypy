@@ -3,7 +3,7 @@
  "package": "ypy",
  "version": "1.0.0",
  "title": "مكتبة ypy للغة APL",
- "description": "مكتبة ypy للغة APL. كلمات عربية للغة APL تلف حزمة ypy.",
+ "description": "دوال مساعدة للملفات والتكرارات بأسماء عربية: التقدّم والطباعة.",
  "entry": "ypy_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
